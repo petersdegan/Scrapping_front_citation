@@ -1,3 +1,6 @@
+# Pour le projet nous avons eu a supprimer le node_modules vous devez avoir node sur votre ordinateur,faire un npm install et ensuite un npm run dev pour voir le rendu nous avons essayer  fait un front pour pouvoir telecharger et controler le scrapping
+
+
 # Nuxt Minimal Starter
 
 Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
